@@ -10,16 +10,34 @@ import { logout } from '../../Firebase'
 
 const Navbar = () => {
 
-  const navRef=useRef();
+  // const navRef=useRef(null);
+
+  // useEffect(()=>{
+  //   window.addEventListener('scroll',()=>{
+  //     if(window.scrollY >= 80){
+  //       navRef.current.classList.add('nav-dark')
+  //     }else{
+  //       navRef.current.classList.remove('nav-dark')
+  //     }
+  //   })
+  // },[])
+
+  
+  const navRef=useRef(null);
 
   useEffect(()=>{
-    window.addEventListener('scroll',()=>{
+    const handleScroll = () => {
+      if (!navRef.current) return;
       if(window.scrollY >= 80){
         navRef.current.classList.add('nav-dark')
       }else{
         navRef.current.classList.remove('nav-dark')
       }
-    })
+    }
+
+    window.addEventListener('scroll', handleScroll)
+    handleScroll() // set initial state
+    return () => window.removeEventListener('scroll', handleScroll)
   },[])
   return (
     
