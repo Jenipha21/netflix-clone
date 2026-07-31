@@ -1,12 +1,12 @@
 import React from 'react'
-import Navbar from '../../components/Navbar/Navbar'
+import Navbar from '../../components/Navbar/Navbar.jsx'
 import './Home.css'
 import hero from '../../assets/hero_banner.jpg'
 import herotitle from '../../assets/hero_title.png'
-import play from '../../assets/Play_icon.png'
+import play from '../../assets/play_icon.png'
 import info from '../../assets/info_icon.png'
 import TitleCards from '../../components/TitleCards/TitleCards'
-import Footer from '../../components/Footer/Footer'
+import Footer from '../../components/Footer/Footer.jsx'
 
 const Home = () => {
   return (
